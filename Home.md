@@ -6,12 +6,12 @@
 Привет, Анон или случайный человек, неравнодушный к свободе интернета . Если ты это читаешь, то ты либо на нашем гитхабе. Мы - группа крипоанархистов, готовящихся к наступлению чебурнета - изоляции рунета от всемирной сети, и присоединиться к нам может каждый. Мы верим в то, что чебурнет может настать из-за появившихся за последние полгода законов: пакет законов об суверенном рунете, закон об идентификации пользователей мессенджеров, запрет на анонимное пополнение интернет кошельков, закон об идентификации пользователей интернет почт, активная борьба РКН с vpn сервисами - наше государство движется в сторону тотальной цензуры и второго «железного занавеса». В наши цели входит сохранение контента, доступ к которому может стать ограниченным в условиях изоляции рунета и, при возможности, разработка способов обхода изоляции, если такие возможны. Мы не призываем к и не планируем свержение и/или действия против действующей власти РФ. Мы не ждем, а готовимся к чебурнету.
 
 ### СОДЕРЖИМОЕ:
-1. [Аппаратная часть](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/%D0%90%D0%9F%D0%9F%D0%90%D0%A0%D0%90%D0%A2%D0%9D%D0%90%D0%AF-%D0%A7%D0%90%D0%A1%D0%A2%D0%AC)
-1. [Программная часть](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/%D0%9F%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C)
-1. [Ссылки на облака с гайдами/прочим цифровым контентом](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/%D0%A1%D0%A1%D0%AB%D0%9B%D0%9E%D0%A7%D0%9A%D0%98-%D0%9D%D0%90-%D0%A4%D0%9E%D0%A2%D0%9E-%D0%A2%D0%92.%D0%9C%D0%90%D0%99%D0%9E%D0%A0%D0%90-%D0%91%D0%95%D0%97-%D0%9F%D0%9E%D0%93%D0%9E%D0%9D-%D0%98-%D0%9E%D0%A0%D0%94%D0%95%D0%A0%D0%90!!-(%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-%D1%83%D0%B6%D0%B5-%D1%82%D0%B2.%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0))
-1. [КОПИЯ ШАПКИ](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/home2)
-1. [Испытания и опыты Network Attached Storage](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE-Network-Attached-Storage)
-1. [торренты](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D0%BC%D0%BE%D1%91-%D0%BC%D0%BD%D0%B5%D0%BD%D0%B8%D0%B5)
+1. [Аппаратная часть](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D0%B0%D0%BF%D0%BF%D0%B0%D1%80%D0%B0%D1%82%D0%BD%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C)
+1. [Программная часть](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%BD%D0%B0%D1%8F-%D1%87%D0%B0%D1%81%D1%82%D1%8C)
+1. [Ссылки на облака с гайдами/прочим цифровым контентом](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#c%D1%81%D1%8B%D0%BB%D0%BE%D1%87%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%84%D0%BE%D1%82%D0%BE-%D1%82%D0%B2%D0%BC%D0%B0%D0%B9%D0%BE%D1%80%D0%B0-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%B3%D0%BE%D0%BD-%D0%B8-%D0%BE%D1%80%D0%B4%D0%B5%D1%80%D0%B0-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-%D1%83%D0%B6%D0%B5-%D1%82%D0%B2%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0)
+1. [Заметка про Network Attached Storage](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki/%D0%97%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE-Network-Attached-Storage)
+1. [Торренты](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D1%82%D0%BE%D1%80%D1%80%D0%B5%D0%BD%D1%82%D1%8B)
+1. [mesh сеть aka подпольный интернет](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#mesh-%D1%81%D0%B5%D1%82%D1%8C-aka-%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82)
 ***
 
 
@@ -99,7 +99,7 @@ http://arhivach.ng/thread/357879/
 ОРР
 http://www.santacruzmesh.net/connect.html#guide
 
-##Заметка про Network Attached Storage
+## Заметка про Network Attached Storage
 NAS - файлопомойка, на которой аноним может хранить терабайты полезной нагрузки. Можно сделать из говна и палок, и плакать **когда** (не если, а когда) рейд бесповоротно сдохнет, или можно попробовать сделать его отказоустойчивым, насколько это возможно. Для этого тебе навряд ли хватит этой вики, но как отправная точка она пойдёт. 
 
 100% гарантий сохранности данных он не обеспечит в любом случае, поэтому **важное** всегда нужно **бэкапить** на отдельный носитель, например, внешний хард, флешку, оптический диск; запаковать в зашифрованный архив с большим ключом или LUKS/VeraCrypt криптоконтейнер, и залить на бесплатное облако. А лучше бекапить важное сразу в несколько разных мест. Вытащить данные со сдохшего рейда практически невозможно. А ещё все здесь написанное - опыт рандомного хуя, и он может в чём-то ошибиться.  
