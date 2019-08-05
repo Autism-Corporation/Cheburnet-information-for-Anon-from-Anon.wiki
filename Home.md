@@ -68,7 +68,8 @@
 4. Если ты только-что очнулся и уже ПОЧАЛОСЬ беги в пятёрку покупай на мамкины деньги 0.5 пшеничной и надвигайся к Петровичу скачивать [DC++](http://dcplusplus.sourceforge.net/)
 1. Для скачивания ВКУДАХТЕ.КОК проходим по ссылке https://vk.com/data_protection?section=rules Внизу кнопка "запросить архив", в архиве будут все твои сообщения.
 
-## mesh сеть aka подпольный интернет
+## подпольные интернеты:
+### mesh сеть
 WIRE. 
 Клиент:
 https://github.com/wireapp
@@ -98,6 +99,91 @@ http://arhivach.ng/thread/359423/
 http://arhivach.ng/thread/357879/
 ОРР
 http://www.santacruzmesh.net/connect.html#guide
+
+https://github.com/russian-meshnet/meshnet-chat-agenda - оче годное русское сообщество.
+
+https://www.reddit.com/r/ru_meshnet
+
+### TOX 
+
+https://tox.chat/
+
+http://www.spy-soft.net/ustanovka-nastrojka-rabota-s-anonimnym-messendzherom-tox/
+
+### WIRE. 
+
+Клиент:
+https://github.com/wireapp
+
+Сервер:
+https://github.com/wireapp/wire-server
+
+### Bitmessage
+
+https://bitmessage.org/wiki/Main_Page
+
+https://book.cyberyozh.com/ru/bitmessage-samyij-anonimnyij-messendzher/
+
+### Tor
+
+https://www.torproject.org/
+
+https://ru.wikipedia.org/wiki/Tor
+
+### I2P
+
+https://habr.com/en/post/97827/
+
+https://geti2p.net/ru/
+
+https://github.com/PurpleI2P/i2pd
+
+### Freenet
+
+http://zenway.ru/page/freenet
+
+https://freenetproject.org/
+
+### Retroshare
+
+https://adorabilis.wordpress.com/rs-quick-entering/
+
+https://habr.com/en/post/279031/
+
+http://retroshare.cc/
+
+### GoodbyeDPI
+
+https://bitbucket.org/ValdikSS/goodbyedpi
+
+### Сайты с теорией
+
+https://privacytools.ru/
+
+https://book.cyberyozh.com/ru/?fl=ru
+
+http://www.ifap.ru/library/book534.pdf - Настольная книга кибердиссидента
+
+
+### Дистрибутивы линукс для обхода блокировок и анонимизации 
+
+### Linux Kodachi
+
+Имеет встроеный впн, который оплачивает создатель, если заподозрит тебя в чём-то нехорошем - отрубит.
+Так что анонимность так себе, но в остальном оче хорош.
+
+https://sourceforge.net/projects/linuxkodachi/
+
+https://codeby.net/threads/kodachi-bezopasnaja-kontr-kriminalisticheskaja-anonimnaja-operacionnaja-sistema.67098/#
+
+https://www.digi77.com/linux-kodachi/
+
+### Tails
+
+https://tails.boum.org/
+
+https://habr.com/ru/post/439716/
+
 
 ## заметка про Network Attached Storage
 NAS - файлопомойка, на которой аноним может хранить терабайты полезной нагрузки. Можно сделать из говна и палок, и плакать **когда** (не если, а когда) рейд бесповоротно сдохнет, или можно попробовать сделать его отказоустойчивым, насколько это возможно. Для этого тебе навряд ли хватит этой вики, но как отправная точка она пойдёт. 
