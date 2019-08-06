@@ -510,7 +510,7 @@ NAS для дома своими руками: https://www.ixbt.com/storage/nas-
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
-#### Cсылки на фото товарища майора без погон и ордера
+## Cсылки на фото товарища майора без погон и ордера
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
