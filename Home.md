@@ -8,7 +8,7 @@
 ### СОДЕРЖИМОЕ:
 1. [Аппаратная часть](#aппаратная-часть)
 1. [Программная часть](#программная-часть)
-1. [Ссылки на облака с гайдами/прочим цифровым контентом](#cсылочки-на-фото-товарища-майора-без-погон-и-ордера)
+1. [Ссылки на облака с гайдами/прочим цифровым контентом](#cсылки-на-фото-товарища-майора-без-погон-и-ордера)
 1. [Заметка про Network Attached Storage](#заметка-про-Network-Attached-Storage)
 1. [Торренты](#tорренты)
 1. [Mesh сеть Tor i2p Freenet и другие подпольные интернеты](#подпольные-интернеты)
@@ -510,7 +510,7 @@ NAS для дома своими руками: https://www.ixbt.com/storage/nas-
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
-## Cсылочки на фото товарища Майора без погон и ордера
+## cсылки на фото товарища Майора без погон и ордера
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
