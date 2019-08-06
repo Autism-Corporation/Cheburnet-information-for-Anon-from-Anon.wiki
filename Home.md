@@ -6,12 +6,12 @@
 Привет, Анон или случайный человек, неравнодушный к свободе интернета. Если ты это читаешь, то ты либо на нашем гитхабе. Мы - группа крипоанархистов, готовящихся к наступлению чебурнета - изоляции рунета от всемирной сети, и присоединиться к нам может каждый. Мы верим в то, что чебурнет может настать из-за появившихся за последние полгода законов: пакет законов об суверенном рунете, закон об идентификации пользователей мессенджеров, запрет на анонимное пополнение интернет кошельков, закон об идентификации пользователей интернет почт, активная борьба РКН с vpn сервисами - наше государство движется в сторону тотальной цензуры и второго «железного занавеса». В наши цели входит сохранение контента, доступ к которому может стать ограниченным в условиях изоляции рунета и, при возможности, разработка способов обхода изоляции, если такие возможны. Мы не призываем к и не планируем свержение и/или действия против действующей власти РФ. Мы не ждем, а готовимся к чебурнету.
 
 ### СОДЕРЖИМОЕ:
-1. [Аппаратная часть](#Aппаратная-часть)
+1. [Аппаратная часть](#aппаратная-часть)
 1. [Программная часть](#программная-часть)
-1. [Ссылки на облака с гайдами/прочим цифровым контентом](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#c%D1%81%D1%8B%D0%BB%D0%BE%D1%87%D0%BA%D0%B8-%D0%BD%D0%B0-%D1%84%D0%BE%D1%82%D0%BE-%D1%82%D0%B2%D0%BC%D0%B0%D0%B9%D0%BE%D1%80%D0%B0-%D0%B1%D0%B5%D0%B7-%D0%BF%D0%BE%D0%B3%D0%BE%D0%BD-%D0%B8-%D0%BE%D1%80%D0%B4%D0%B5%D1%80%D0%B0-%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE-%D1%81%D0%B5%D0%B9%D1%87%D0%B0%D1%81-%D1%83%D0%B6%D0%B5-%D1%82%D0%B2%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D0%BD%D0%B8%D0%BA%D0%B0)
-1. [Заметка про Network Attached Storage](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D0%B7%D0%B0%D0%BC%D0%B5%D1%82%D0%BA%D0%B0-%D0%BF%D1%80%D0%BE-network-attached-storage)
-1. [Торренты](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D1%82%D0%BE%D1%80%D1%80%D0%B5%D0%BD%D1%82%D1%8B)
-1. [Mesh сеть Tor i2p Freenet и другие подпольные интернеты](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/wiki#%D0%BF%D0%BE%D0%B4%D0%BF%D0%BE%D0%BB%D1%8C%D0%BD%D1%8B%D0%B5-%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%BD%D0%B5%D1%82%D1%8B)
+1. [Ссылки на облака с гайдами/прочим цифровым контентом](#cсылочки-на-фото-тв.майора-без-погон-и-ордера!!-(возможно сейчас-уже-тв.подполковника))
+1. [Заметка про Network Attached Storage](#заметка-про-Network-Attached-Storage)
+1. [Торренты](#tорренты)
+1. [Mesh сеть Tor i2p Freenet и другие подпольные интернеты](#подпольные-интернеты)
 ***
 
 
@@ -60,7 +60,7 @@
 `Само собой хорошо и территориально разнести, и иметь бэкап, и лучше не один. Само собой лучше иметь полную копию данных, чем не иметь ее. Но самое дешевое что вы способны сделать-это построить массив. О нем выше. `
 `Затем, если позволяют средства и возможности, выносите информацию за пределы квартиры. И здесь все зависит от ваших личных предпочтений и возможностей. Буквально от пачки блюреев на бабушкиной полке до сети из друзей, здесь нет универсальных решений.`
 
-#### программная часть
+## программная часть
 ### А чем качать?
 1. Скачивать _мокрые_письки.mp4_ c YouTube лучше всего с [Ummy Downloader](https://videodownloader.ummy.net/ru/), для пердоликов [youtube-dl](https://rg3.github.io/youtube-dl/)
 2. Для скачивания интернетов подойдёт [Teleport Pro](https://www.softportal.com/software-53-teleport-pro.html) (Есть ещё версия ULTRA но она отличается лишь 1 функцией которая добавляет возможность запихнуть в .txt файл до 4094 ссылки и скачать их) главное не обосрись с настройками и заместо конкретного сайта не скачай пол интернета) прога простая как вакаба, кряки есть. Есть ещё [HTTrack Website Copier](https://www.httrack.com/page/2/), [WebCopy](https://www.cyotek.com/cyotek-webcopy/downloads), [Darcy Ripper](https://darcyripper.com/features/downloads/) но инфу о них сами гуглите.       [Teleport Pro крякнутая и ру$$ифицированная](https://kilosofta.com/files/844) **пароль к архиву kilo**. Для линукса можно юзать `wget -mkEpnp http://example.org`. Для дампа всяких “Index of /” есть `wget -m -np -c -R “index.html*” “http://example.org"`. 
@@ -510,7 +510,7 @@ NAS для дома своими руками: https://www.ixbt.com/storage/nas-
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
-## cсылочки на фото тв.майора без погон и ордера!! (возможно сейчас уже тв.подполковника)
+## Cсылочки на фото тв.майора без погон и ордера!! (возможно сейчас уже тв.подполковника)
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
@@ -736,7 +736,7 @@ https://yadi.sk/d/H9OxVjn0uopNt
 https://drive.google.com/drive/u/0/folders/1Kniiw-sBuEsj41spB4G8JWcxSLhfcXJC
 книги по варкрафту
 
-## торренты
+## Tорренты
 ### 20 гигов тредов
 
 ![](https://raw.githubusercontent.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/master/pic/arhiv_dosok.png)
