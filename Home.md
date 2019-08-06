@@ -1,6 +1,3 @@
-[Ссылки на облака с гайдами/прочим цифровым контентом](#cсылки-на-фото-товарища-майора-без-погон-и-ордера)
-
-#### Cсылки на фото товарища майора без погон и ордера
 [Онлайн время до блока вашего ануса.](https://andreymal.org/russia404/live/russia404.svg)
 
 Краткая информация о том как проебать неделю жизни за сохранением интернетов:
@@ -513,7 +510,7 @@ NAS для дома своими руками: https://www.ixbt.com/storage/nas-
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
-## cсылки на фото товарища Майора без погон и ордера
+#### Cсылки на фото товарища майора без погон и ордера
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
