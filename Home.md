@@ -32,8 +32,9 @@
 Не пренебрегай ширпотребными фильмами и сериалами, волны импортозамещения всё равно смоют их с экранов телеящика.
 Если любитель-не пренебрегай даже сортирными комедиями отечественного производства-рано или поздно вечно оскорблённые и их забанят. Потом нигде не найдёшь.
 
+***
 
-## Aппаратная часть
+# Aппаратная часть
 ### На что сохранять контент?
 **HDD** - Самый оптимальный вариант. Если не доёбывать его включениями-выключениями по 20 раз в день, не ронять на пол и хранить в нормальных условиях-жить будет долго. А ещё если вдруг что случится, есть специальные конторы, которые с убитого харда информацию вытащат за пару к $ (для тв.Набутылина бесплатно).
 
@@ -63,15 +64,19 @@
 `Само собой хорошо и территориально разнести, и иметь бэкап, и лучше не один. Само собой лучше иметь полную копию данных, чем не иметь ее. Но самое дешевое что вы способны сделать-это построить массив. О нем выше. `
 `Затем, если позволяют средства и возможности, выносите информацию за пределы квартиры. И здесь все зависит от ваших личных предпочтений и возможностей. Буквально от пачки блюреев на бабушкиной полке до сети из друзей, здесь нет универсальных решений.`
 
-## программная часть
+***
+
+# программная часть
 ### А чем качать?
 1. Скачивать _мокрые_письки.mp4_ c YouTube лучше всего с [Ummy Downloader](https://videodownloader.ummy.net/ru/), для пердоликов [youtube-dl](https://rg3.github.io/youtube-dl/)
-2. Для скачивания интернетов подойдёт [Teleport Pro](https://www.softportal.com/software-53-teleport-pro.html) (Есть ещё версия ULTRA но она отличается лишь 1 функцией которая добавляет возможность запихнуть в .txt файл до 4094 ссылки и скачать их) главное не обосрись с настройками и заместо конкретного сайта не скачай пол интернета) прога простая как вакаба, кряки есть. Есть ещё [HTTrack Website Copier](https://www.httrack.com/page/2/), [WebCopy](https://www.cyotek.com/cyotek-webcopy/downloads), [Darcy Ripper](https://darcyripper.com/features/downloads/) но инфу о них сами гуглите.       [Teleport Pro крякнутая и ру$$ифицированная](https://kilosofta.com/files/844) **пароль к архиву kilo**. Для линукса можно юзать `wget -mkEpnp http://example.org`. Для дампа всяких “Index of /” есть `wget -m -np -c -R “index.html*” “http://example.org"`. 
+2. Для скачивания интернетов подойдёт [Teleport Pro](https://www.softportal.com/software-53-teleport-pro.html) (Есть ещё версия ULTRA но она отличается лишь 1 функцией которая добавляет возможность запихнуть в .txt файл до 4094 ссылки и скачать их) главное не обосрись с настройками и заместо конкретного сайта не скачай пол интернета) прога простая как вакаба, кряки есть. Есть ещё [HTTrack Website Copier](https://www.httrack.com/page/2/), [WebCopy](https://www.cyotek.com/cyotek-webcopy/downloads), [Darcy Ripper](https://darcyripper.com/features/downloads/) но инфу о них сами гуглите. [Teleport Pro крякнутая и ру$$ифицированная](https://kilosofta.com/files/844) **пароль к архиву kilo**. Для линукса можно юзать `wget -mkEpnp http://example.org`. Для дампа всяких “Index of /” есть `wget -m -np -c -R “index.html*” “http://example.org"`. 
 3. Для скачивания видео-о-истории-бутылок с сайтов (Instagram, tumblr, YouTube, SoundCloud mp3, Facebook, VK, Xvideos, Putlocker, Vimeo ...) подойдёт [Tube Offline](https://www.tubeoffline.com/)
 4. Если ты только-что очнулся и уже ПОЧАЛОСЬ беги в пятёрку покупай на мамкины деньги 0.5 пшеничной и надвигайся к Петровичу скачивать [DC++](http://dcplusplus.sourceforge.net/)
 1. Для скачивания ВКУДАХТЕ.КОК проходим по ссылке https://vk.com/data_protection?section=rules Внизу кнопка "запросить архив", в архиве будут все твои сообщения.
 
-## подпольные интернеты:
+***
+
+# подпольные интернеты:
 ### mesh сеть
 WIRE. 
 Клиент:
@@ -513,14 +518,21 @@ NAS для дома своими руками: https://www.ixbt.com/storage/nas-
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
+***
 
-## защита и шифрование сетевого трафика
+# защита и шифрование сетевого трафика
 
-## Oсновные программы для защиты Windows
+***
 
-## Oсновные программы для защиты Android
+# Oсновные программы для защиты Windows
 
-## Cсылки на фото товарища майора без погон и ордера
+***
+
+# Oсновные программы для защиты Android
+
+***
+
+# Cсылки на фото товарища майора без погон и ордера
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
@@ -746,7 +758,9 @@ https://yadi.sk/d/H9OxVjn0uopNt
 https://drive.google.com/drive/u/0/folders/1Kniiw-sBuEsj41spB4G8JWcxSLhfcXJC
 книги по варкрафту
 
-## Tорренты
+***
+
+# Tорренты
 ### 20 гигов тредов
 
 ![](https://raw.githubusercontent.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/master/pic/arhiv_dosok.png)
