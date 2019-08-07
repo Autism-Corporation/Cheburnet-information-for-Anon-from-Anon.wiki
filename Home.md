@@ -12,6 +12,7 @@
 1. [Заметка про Network Attached Storage](#заметка-про-Network-Attached-Storage)
 1. [Торренты](#tорренты)
 1. [Mesh сеть Tor i2p Freenet и другие подпольные интернеты](#подпольные-интернеты)
+2. 
 ***
 
 
@@ -509,6 +510,13 @@ ZFS по слоям от железа к ФС:
 NAS для дома своими руками: https://www.ixbt.com/storage/nas-howto-part2.shtml  
 Ограничения ZFS и введение: https://www.ixsystems.com/community/threads/slideshow-explaining-vdev-zpool-zil-and-l2arc-for-noobs.7775/  
 FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
+
+
+## защита и шифрование сетевого трафика
+
+## основные программы для защиты Шindows
+
+## основные программы для защиты Android
 
 ## Cсылки на фото товарища майора без погон и ордера
 ##### Софт на пекарню:  
