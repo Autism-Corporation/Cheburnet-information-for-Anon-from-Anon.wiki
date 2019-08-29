@@ -701,6 +701,48 @@ ProxyDroid -
 - [200 гигов Computer science литературы на ангельском.](https://torrentz.run/user/j3w1/)
 - [Много книг советского периода](https://www.ph4s.ru/)
 - [Книго-помойка матмеха](https://vzvod621.narod.ru/)
+- [bookfi.net](http://bookfi.net) - Самая большая электронная библиотека рунета. Поиск книг и журналов. 2млн+ книг, без регистрации, бесплатно.
+- [mexalib.com](http://mexalib.com/) - очень приятный сайт, много книг, рубрикатор, поиск, скачивание одним кликом
+- [padabum.com](http://padabum.com) - Огромная библиотека, бесплатно, без регистрации, поиск
+- [tehlit.ru](http://www.tehlit.ru) - ТехЛит.ру) - крупнейшая бесплатная электронная интернет библиотека для «технически умных» людей
+- [lib.ru](http://www.lib.ru) - Библиотека Максима Мошкова
+- [rvb.ru](http://rvb.ru) - РВБ бесплатный научно-образовательный интернет-ресурс, рассчитанный на школьников, студентов, преподавателей и исследователей русской литературы
+- [samlib.ru](http://samlib.ru) - Lib.ru: Журнал «Самиздат»
+- [lib.rus.ec](http://lib.rus.ec) - Либрусек
+- [lib.aldebaran.ru](http://lib.aldebaran.ru) - Библиотека Альдебаран
+- [royallib.com](http://royallib.com) - большой выбор по всем жанрам, хорошо структурирована по авторам, сериям и книгам
+- [smallweb.ru](http://smallweb.ru) - Маленькая паутинка. Не очень большая библиотека книг в формате CHM
+- [nesenenko.narod.ru](http://www.nesenenko.narod.ru) - Книжные полки Алексея Несененко. Библиотека не очень большая, но в ней иногда можно найти книги, отсутствующие у «монстров»
+- [fictionbook.ru](http://www.fictionbook.ru) - Библиотека Fictionbook.lib. Большая сетевая библиотека
+- [wdl.org.ru](http://www.wdl.org/ru) - Мировая цифровая библиотека
+- [tiera.ru](http://bib.tiera.ru) - библиотека КоЛХоЗа. Электронная библиотека преимущественно естественнонаучной литературы
+- [flibusta.net](http://flibusta.net) - Флибуста. Книжное братство
+- [litportal.ru](http://litportal.ru) - Литературный сетевой ресурс
+- [bookz.ru](http://bookz.ru) - более 100 000 книг
+- [bestlibrary.ru](http://bestlibrary.ru) - онлайн библиотека
+- [voennizdat.com](http://voennizdat.com) - Военная литература
+- [reeed.ru](http://reeed.ru/lib) - Библиотека Глобус
+- [fenzin.org](http://www.fenzin.org) - Фэнзин) - сайт о фантастике и фэнтези
+- [infoliolib.info](http://www.infoliolib.info) - Университетская электронная библиотека
+- [ngpedia.ru](http://www.ngpedia.ru) - Большая Энциклопедия Нефти и Газа
+- [ideatech.narod.ru](http://ideatech.narod.ru/) - Библиотека проекта ИИ_НАНО AI_NANO Library
+- [homelab.atspace.com](http://homelab.atspace.com/library.html) - HomeLab) - библиотека домашних экспериментаторов
+- [cqham.ru](http://www.cqham.ru/lib.htm) - Библиотека радиолюбителя
+- [izmailonline.com](http://www.lib.izmailonline.com) - Электронная библиотека ЛИБ
+- [prlib.ru](http://www.prlib.ru/) - Президентская библиотека им. Б.Н.Ельцина (скачивать нельзя, только читать онлайн)
+- [mp3-kniga.ru](http://mp3-kniga.ru/bibliofil.htm) - Библиофил) - музей старых книг. Виртуальный музей детской книги.
+- [audioknigi.club](http://audioknigi.club/) - Аудиокниги. Cлушаем онлайн (бесплатно, более 11 тысяч аудиокниг)
+- [world-art.ru](http://www.world-art.ru/) - Мировое искусство: живопись, литература, анимация, кино
+- [oldgazette.ru](http://www.oldgazette.ru) - Старые газеты. Впечатляющих размеров архив газет, в основном советского периода
+- [nkj.ru](http://www.nkj.ru) - Архив журнала «Наука и жизнь»
+- [jt-arxiv.narod.ru](http://jt-arxiv.narod.ru) - Архив журнала «Юный техник» и приложений к нему
+- [zr.ru](http://www.zr.ru/archive/zr) - Архив журнала «За рулём»
+- [radio.ru](http://www.radio.ru/archive) - Архив журнала «Радио»
+- [pravilnieknigi.info](http://pravilnieknigi.info/) - Правильные книги
+- [kramola.info](http://www.kramola.info/books) - Раздел «Книги» сайта Крамола
+- [reeed.ru](http://reeed.ru/libraries.php) - Cписок библиотек качественно оформленных книг от авторов проекта REEED.RU
+- [infoliolib.info](http://www.infoliolib.info/libs.html) - подборка библиотек и ресурсов от infoliolib
+- [so-l.ru](http://so-l.ru/news/show/13906013) - Бесценный список ссылок электронных библиотек в Интернете
 
 ##### Всё и сразу:
 - [katcr.co](https://katcr.co/) - **Осторожно, KickAssTorrents имеет очень много фишинговых "зеркал". Причём ни один антифишинг их не распознаёт.**
