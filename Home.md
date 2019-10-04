@@ -118,13 +118,17 @@ https://github.com/russian-meshnet/meshnet-chat-agenda - оче годное р�
 
 https://www.reddit.com/r/ru_meshnet
 
+### CJDNS & Yggdrasil
+https://habr.com/ru/post/443934/ — это распределённая Mesh сеть, которая работет в Overlay режиме, позволяя сделать интернет поверх интернета.
+https://habr.com/ru/company/cjdns/blog/237365/ — Получаем паки мокрых писек при железном занавесе.
+
 ### TOX 
 
 https://tox.chat/
 
 http://www.spy-soft.net/ustanovka-nastrojka-rabota-s-anonimnym-messendzherom-tox/
 
-### WIRE. 
+### WIRE
 
 Клиент:
 https://github.com/wireapp
