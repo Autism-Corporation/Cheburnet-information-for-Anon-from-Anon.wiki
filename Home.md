@@ -1,7 +1,5 @@
 [Онлайн время до блока вашего ануса.](https://andreymal.org/russia404/live/russia404.svg)
 
-Краткая информация о том как проебать неделю жизни за сохранением интернетов:
-
 ***
 ![](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/blob/master/pic/tv_butilka.png)
 
