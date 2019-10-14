@@ -155,6 +155,8 @@ https://geti2p.net/ru/
 
 https://github.com/PurpleI2P/i2pd
 
+[Список сайтов i2p](https://docviewer.yandex.ru/view/0/?page=6&*=2NrIQr2%2FsVz4JfSYB%2BQTGUib3Xt7InVybCI6InlhLWRpc2stcHVibGljOi8vcXRadXlIUm5rN1JWVlpOanBXQzlqRHlmVWczYmRRQWFoMnNVbTQrTmx3az06L9Ch0L%2FQuNGB0LrQuCDRgdCw0LnRgtC%2B0LIvVE9SIGkycC5kb2N4IiwidGl0bGUiOiJUT1IgaTJwLmRvY3giLCJub2lmcmFtZSI6ZmFsc2UsInVpZCI6IjAiLCJ0cyI6MTU3MDgzMTUzODcwNiwieXUiOiIzODk1MTk0NjMxNTY5MzI0NjQ5In0%3D)
+
 ### Freenet
 
 http://zenway.ru/page/freenet
@@ -807,6 +809,12 @@ https://info.stylee32.net/
 
 https://www.reddit.com/r/DataHoarder/wiki/index
 Редитовский аналог этой вики, содержит дохуище важной инфы, обязателен к чтению.
+
+https://yadi.sk/d/ekpPIEQMeg66Y
+Различные гайды
+
+https://yadi.sk/d/CSus6Z5Bv5j88g
+Различные установочники рассортированные по категориям 
 
 https://yadi.sk/d/nfSpf3rC3UA9g8
 Различные гайды
