@@ -173,6 +173,9 @@ http://retroshare.cc/
 
 https://bitbucket.org/ValdikSS/goodbyedpi
 
+* Тоже самое под линукс: https://github.com/bol-van/zapret
+* Тоже самое с GUI для спермблядей/пердоликов/анальных клоунов: https://github.com/SadeghHayeri/GreenTunnel
+
 ### Сайты с теорией
 
 https://privacytools.ru/
@@ -200,6 +203,11 @@ https://www.digi77.com/linux-kodachi/
 https://tails.boum.org/
 
 https://habr.com/ru/post/439716/
+
+### VPN
+
+http://www.govpn.info/ - это простой демон виртуальных частных сетей, код которого нацелен на лёгкость чтения и анализа, безопасность, устойчивость к DPI/цензуре. Основная фишка в одинаковости пакетов и их частоты, использовании шифрования альтернативного от разработанных Академии Национальный Безопасности = отсутствие бэкдора шифрования (наверное) [Про уязвимости в шифровании от АНБ](https://t.me/black_triangle_zip/95)
+
 
 ***
 
