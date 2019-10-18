@@ -17,18 +17,17 @@
 1. [Заметка про Network Attached Storage](#заметка-про-Network-Attached-Storage)
 1. [Ссылки на облака с гайдами/прочим цифровым контентом](#cсылки-на-фото-товарища-майора-без-погон-и-ордера)
 1. [Торренты](#Tорренты)
-1. [План действий если вы все проебали](#Eсли-уже-почалося)
 
 ***
 
 # Краткая инструкция:
 1. обеспечь анонимность, ты ведь не хочешь присесть на шардоне разлива 1823 года? - [впн/шедоусокс/тор твои бро](#подпольные-интернеты), сделай запуск основной ОС трукриптом, вторую систему поставь линукс. 
-2. обеспечь сохранность данный - установи md5 чекер и сверяй хэши своих накоплений,  поставь victoria hdd/ssd и чекай диски  на бэды/сделай резервную копию особо-важного контента на hdd и убери диск в шкаф.
+2. обеспечь сохранность данный - установи md5 чекер и сверяй хэши своих накоплений, поставь victoria hdd/ssd и чекай диски на бэды, сделай резервную копию особо-важного контента на hdd и убери диск в шкаф.
 3. Скачай инфу 1 важности:
-* Если вы пердолик - начинайте скачивать драйвера и программы (короче весь необходимый софт) с вероятностью 95% после ПОЧАЛОСЯ ваше shh с консолькой станут бесполезны, а репозитории превратятся в тыкву #404, и если что-то отвалится то обновить с репозитория вы не сможете.
-* Если вы погромист - качайте документацию, наборы библиотек/плагинов, пак Go/C++/C#/Haskel/Swift/JS/Java/Python (на всякий случай, ведь вы не знаете что понадобится через год), стоит ещё скачать интересные репы гитхаба с вашим ЯП ибо хуй потом скачаешь. Для быстрого скачивания погромирований рекомендую: скачать на рутрекере наборы IDE от JetBrains (качай все хуй знает что потом понадобиться), для примера возьму кожевенного питона PyCharm через настройки скачиваем все либы (в файлах либы должна быть документация), идём на гитхаб ставим поиск python и выкачиваем телепортом, потом идём на хабр и по такому же сценарию выкачиваем там статьи питона, по аналогии делаем с другими языками, после этих действий удаляем мусор и всякий hello world.
-* Заведи флешку со всеми универсальными установочниками: текстового редактора/аудио-видео плееров/софт который может тебе пригодится от paint.net до wireshark.
-4. До заполни носители всяким развлекательным контентом вида хентай/мемасы/фильмы/сериалы/анима/прон +18, всякие установочники ААА игорей на +50гб лучше сбрасывать на наши облака, естественно в виде архивов WinRar 5 с паролем без сжатия и шифрованием имён (ведь они и так сжаты, а сжимая их винраром ты дашь только нагрузку на проц).
+* Если вы пердолик - начинайте скачивать драйвера и программы (короче весь необходимый стафф) с вероятностью 95% после ПОЧАЛОСЯ ваше shh с консолькой станут бесполезны, а репозитории превратятся в тыкву #404, и если что-то отвалится то обновить с репозитория вы не сможете.
+* Если вы погромист - качайте документацию, наборы библиотек/плагинов, пак Go/C++/C#/Haskel/Swift/JS/Java/Python (на всякий случай, ведь вы не знаете что понадобится через год), стоит ещё скачать интересные репы гитхаба с вашим ЯП ибо хуй потом скачаешь. Для быстрого скачивания погромирований рекомендую алгоритм: скачать на рутрекере наборы IDE от JetBrains (качай все хуй знает что потом понадобиться), для примера возьму кожевенного питона PyCharm через настройки скачиваем все либы (в файлах либы должна быть документация), идём на гитхаб ставим поиск python и выкачиваем программой телепорт (настройки вложения тестируй сам), потом идём на хабр и по такому же сценарию выкачиваем там статьи питона, по аналогии делаем с другими языками, после этих действий удаляем мусор и всякий hello world.
+* Заведи флешку со всеми универсальными установочниками: текстового редактора/аудио-видео плеера/софт который может тебе пригодится от paint.net до wireshark.
+4. До заполни носители всяким развлекательным контентом вида хентай/мемасы/фильмы/сериалы/анима/прон +18, всякие установочники ААА игорей на +50гб лучше сбрасывать на отечественные облака, естественно в виде архивов WinRar 5 с паролем без сжатия и шифрованием имён (ведь они и так сжаты, а сжимая их винраром ты дашь только нагрузку на проц).
 
 ![](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/blob/master/pic/tv_butilka9.png)
 
@@ -45,7 +44,7 @@
 
 Самый надёжные жд по среднему сроку службы и меньшему количеству брака завода являются  **Seagate Constellation** и **Western Digital Green**, прежде чем бежать на рынок за жд от Ашота читаем отзывы по конкретной марке, так же не беги за жд с авито потому что тебе могут продать хлам который завтра может посыпаться по цене нового.
 
-Если собираетесь хранить коллекцию [тв.Майора](https://xn--b1aew.xn--p1ai/) то не поскупитесь на [RAID](https://ru.wikipedia.org/wiki/RAID) ведь даже самый надёжный диск может посыпаться через 2 дня после покупки конкретно у вас. 
+Если собираетесь хранить коллекцию [тв.Майора](https://xn--b1aew.xn--p1ai/) то не поскупитесь на [RAID](https://ru.wikipedia.org/wiki/RAID) ведь даже самый надёжный диск может посыпаться через 2 дня после покупки конкретно у вас из-за неудачной партии.
 
 **SSD** - Для архивариуса нинужно. Оверпрайс, во много раз меньше размер за те же деньги, да и хранит информацию без подключения к электроэнергии полгода-год, потом деградирует. Для хранения чего-нибудь эдакого сойдёт - хуйнул об стену и никто ничего не восстановит. Так-же SSD отлично подходит для раздачи торрентов потому как при чтении практически не изнашивается в отличие от HDD.
 
@@ -79,6 +78,7 @@
 3. Для скачивания видео-о-истории-бутылок с сайтов (Instagram, tumblr, YouTube, SoundCloud mp3, Facebook, VK, Xvideos, Putlocker, Vimeo ...) подойдёт [Tube Offline](https://www.tubeoffline.com/)
 4. Если ты только-что очнулся и уже ПОЧАЛОСЬ беги в пятёрку покупай на мамкины деньги 0.5 пшеничной и надвигайся к Петровичу скачивать [DC++](http://dcplusplus.sourceforge.net/)
 1. Для скачивания ВКУДАХТЕ.КОК проходим по ссылке https://vk.com/data_protection?section=rules Внизу кнопка "запросить архив", в архиве будут все твои сообщения.
+1. Для скачивания стены человека/группы ВКУДАХТЕ.КОК (посты/коментарии/картинки) есть сайт [vkmate.ru](http://vkmate.ru/servisy/sohranenie-steny-vkontakte/)
 2. Есть ещё результат инцеста DC++ и Bithoven с участием протокола UDP - [Mediacoin](https://mediacoin.pro/@bTsXjtQYMAH), тут все просто раздаёшь/качаешь контент как в торрентах, все анонимно и шифровано (никто не проверял, но выглядит доверчиво), в сети есть петабайты разношерстного контента от книжек по погромированию/видосов о кулинарии/фильмов до террористических пособий/как подорвать хату/коллекций сержантских погон, есть ещё фишка - можно заработать раздавая контент по курсу 1.2 рубля за гигабайт (за день вялой раздачи на пачку сигарет заработать можно).
 
 ***
@@ -122,6 +122,7 @@ https://www.reddit.com/r/ru_meshnet
 
 ### CJDNS & Yggdrasil
 https://habr.com/ru/post/443934/ — это распределённая Mesh сеть, которая работет в Overlay режиме, позволяя сделать интернет поверх интернета.
+
 https://habr.com/ru/company/cjdns/blog/237365/ — Получаем паки мокрых писек при железном занавесе.
 
 ### TOX 
@@ -158,7 +159,7 @@ https://geti2p.net/ru/
 
 https://github.com/PurpleI2P/i2pd
 
-[Список сайтов i2p](https://docviewer.yandex.ru/view/0/?page=6&*=2NrIQr2%2FsVz4JfSYB%2BQTGUib3Xt7InVybCI6InlhLWRpc2stcHVibGljOi8vcXRadXlIUm5rN1JWVlpOanBXQzlqRHlmVWczYmRRQWFoMnNVbTQrTmx3az06L9Ch0L%2FQuNGB0LrQuCDRgdCw0LnRgtC%2B0LIvVE9SIGkycC5kb2N4IiwidGl0bGUiOiJUT1IgaTJwLmRvY3giLCJub2lmcmFtZSI6ZmFsc2UsInVpZCI6IjAiLCJ0cyI6MTU3MDgzMTUzODcwNiwieXUiOiIzODk1MTk0NjMxNTY5MzI0NjQ5In0%3D)
+[Список сайтов i2p и Tor](https://docviewer.yandex.ru/view/0/?page=6&*=2NrIQr2%2FsVz4JfSYB%2BQTGUib3Xt7InVybCI6InlhLWRpc2stcHVibGljOi8vcXRadXlIUm5rN1JWVlpOanBXQzlqRHlmVWczYmRRQWFoMnNVbTQrTmx3az06L9Ch0L%2FQuNGB0LrQuCDRgdCw0LnRgtC%2B0LIvVE9SIGkycC5kb2N4IiwidGl0bGUiOiJUT1IgaTJwLmRvY3giLCJub2lmcmFtZSI6ZmFsc2UsInVpZCI6IjAiLCJ0cyI6MTU3MDgzMTUzODcwNiwieXUiOiIzODk1MTk0NjMxNTY5MzI0NjQ5In0%3D)
 
 ### Freenet
 
@@ -225,7 +226,7 @@ DNS Crypt - защита от [перехвата DNS](https://en.wikipedia.org/
 Поддерживается нативно в Android начиная с 9 версии (Settings > Network & Internet > Private DNS).  
 
 ### Туннели, прокси и вот это всё
-Существует множество решений для построения защищенного туннеля, но мы рассмотрим лишь некоторые известные: OpenVPN, WireGuard, Shadowsocks (Outline), V2Ray.  
+Существует множество решений для построения защищенного туннеля, но мы рассмотрим лишь некоторые известные: OpenVPN/WireGuard/Shadowsocks (Outline)/V2Ray/SHH. 
 У каждого есть свои преимущества и недостатки, подробно расписывать которые займёт не один десяток страниц. Кому это интересно уже сами всё знают, для остальных быстро пробежимся по каждому из вариантов:  
 
 **OpenVPN**
@@ -296,7 +297,7 @@ DNS Crypt - защита от [перехвата DNS](https://en.wikipedia.org/
 
 Если нужна кроссплатформенность ставь [Keepassxc](https://keepassxc.org/download/).
 
-Уязвимости `возможность скрытого экспорта базы из запущенного KeePass` и `возможность подмены обновлений` закрыты, но для безопасности лучше обновлять ручками с офф.сайта. К плюсам можно отнести: возможность каштома автозаполения для каждого сайта и то что можно использовать автозаполнение например для клиента в WoWке.
+Уязвимости `возможность скрытого экспорта базы из запущенного KeePass` и `возможность подмены обновлений` закрыты, но для безопасности лучше обновлять ручками с офф.сайта. К плюсам можно отнести: возможность каштома автозаполения полей  для каждого сайта и то что можно использовать автозаполнение например для клиента в десктопных играх(нужен плагин).
 
 [Sandboxie](https://www.softportal.com/software-16837-sandboxie.html) - утилита, которая представляет собой защищенную программную оболочку изолированную на уровне ОС от всего остального. Можно запускать различные приложения и следить за их реакциями (вдруг ты скачал с торрентов вишмастер), сидеть с браузеров без риска словить винлокер, и прочие.
 
@@ -309,8 +310,8 @@ DNS Crypt - защита от [перехвата DNS](https://en.wikipedia.org/
 Каждое устройство с FireChat фактически становится ретранслятором для других устройств с этой программой, организуя распределенную mesh-сеть. С помощью программы можно создавать собственные сети, в которых каждое устройство имеет равные права.
 
 [Turbo VPN](https://turbo-vpn.ru.uptodown.com/android) - Бесплатный VPN без хуёв.
-Из плюсов: Полностью бесплатно/есть выбор стран/нету ограничений по времени и трафику/не режется скорость.
-Из минусов: Приложение скорее всего не очень защищено для киберкакинга/постинга погон - тв.сержант вероятно соснёт вычисляя тебя по IP, тв.майор вероятно посадит на бутылку.
+Из плюсов: Полностью бесплатно/есть выбор стран/нету ограничений по времени и трафику/не режет скорость.
+Из минусов: Приложение скорее всего не очень защищено для киберкакинга/постинга погон - тв.сержант вероятно соснёт вычисляя тебя по IP, а вот тв.майор вероятно посадит на бутылку шардоне.
 
 [Lucky Patcher](https://freesoft.ru/android/lucky_patcher_android) - пересобирай пакеты/шифруй директории/меняй имена, ты же не хочешь присесть на изысканное шардоне 1815 года за пиратский WinRar?
 ***
@@ -648,12 +649,12 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
-- [rsload.net](https://rsload.net/)**__________**[onhax.me](https://onhax.me/) - Варез, кряки, репаки, кейгены. Без хуёв.
+- [rsload.net](https://rsload.net/)**__________**[onhax.me](https://onhax.me/) - Варез/кряки/репаки/кейгены. Без хуёв.
 - [portableapps.com](https://portableapps.com/)
 - [softportal.com](https://www.softportal.com/)
 - [startcrack.com](https://startcrack.com/)
 - [teamos-hkrg.com](https://teamos-hkrg.com/index.php)
-- [karanpc.com](https://karanpc.com/) - Варез, кряки, репаки, кейгены. 
+- [karanpc.com](https://karanpc.com/) - Варез/кряки/репаки/кейгены.
 
 ##### Софт на ведроид:
 - [4pda.ru](https://4pda.ru/) - Без иронии. После наступления чебурнета эта файлопомойка начнёт массово тереть варез, лишь бы её не заблочили. Качай пока не поздно.
@@ -666,10 +667,10 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 - [mob.org](https://mob.org/) 
 
 ##### Игры:
-- [Skidrow](https://www.skidrowcodex.net/), [CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
+- [Skidrow](https://www.skidrowcodex.net/)__________[CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
 - [isohunt.ee](https://isohunt.ee/) 
 - [small-games.info](https://small-games.info/) - Осторожнее, очень много локализации. Но можно найти и оригиналы. Для скачивания торрентов необходимо 1 репутация, без неё даёт ссылки на скачивае с параш вида Unibytes с анальными резалками скорости.
-- [igg-games.com](https://igg-games.com)**__________**[apunkagames.com](https://apunkagames.com/)**__________**[fullypcgames.net](https://www.fullypcgames.net/) - Ставят пароль на некоторые архивы. Пароль один и тот же. 
+- [igg-games.com](https://igg-games.com)__________[apunkagames.com](https://apunkagames.com/)__________[fullypcgames.net](https://www.fullypcgames.net/) - Ставят пароль на некоторые архивы. Пароль один и тот же. 
 - [myplaycity.com](https://www.myplaycity.com/) - Платные игры задаром, при том легально. Правда рекламы дохуя, но её можно выпилить. 
 - https://rutracker.org/forum/viewtopic.phpt=4252995 -Ромсет с играми SEGA 
 - https://rutracker.org/forum/viewtopic.phpt=4276171 -Для N64 
@@ -688,11 +689,11 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 
 ##### Кинцо и сериалы:
 - [yts.lt](https://yts.lt/) - Практически все поделия Голливуда (и не только) в хорошем качестве и относительно небольшом размере. Домен именно .am, всё остальное фишинг с фильмами без видеоряда, которые предлагают скачать плагин для воспроизведения.
-- [ettv.tv](https://www.ettv.to/)**__________**[eztv.io](https://eztv.io/)**__________**[pirateiro.com](https://pirateiro.com/) - Сериальчики. Жаль только что большинство TVRipы с ватермарками каналов.
+- [ettv.tv](https://www.ettv.to/)__________[eztv.io](https://eztv.io/)__________[pirateiro.com](https://pirateiro.com/) - Сериальчики. Жаль только что большинство TVRipы с ватермарками каналов.
 - [nyaa.si](https://nyaa.si) - В основном анима, но есть и нормальный контент.
 - [opensubtitles.org](https://www.opensubtitles.org/ru) - Субтитры практически ко всему и практически на всех языках.
 Если русских субтитров нет на OpenSubtitles, то они есть здесь:
-- [subs.com.ru](https://subs.com.ru/)**__________**[subtitry.ru](https://subtitry.ru/)**__________**[vse-subtitri.ru](https://vse-subtitri.ru/) - Если русских субтитров нет на OpenSubtitles, то они есть здесь.
+- [subs.com.ru](https://subs.com.ru/)__________[subtitry.ru](https://subtitry.ru/)__________[vse-subtitri.ru](https://vse-subtitri.ru/) - Если русских субтитров нет на OpenSubtitles, то они есть здесь.
 
 ##### Литература:
 - [pdfstop.com](https://pdfstop.com/)
@@ -779,7 +780,7 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 - [tfile.co](https://megatfile.cc/)
 - [nnm-club.me](https://nnmclub.to/) 
 - [torlock.com](https://www.torlock2.com/) - Платит юзерам 1 доллар за нахождение фейкового торрента. Так что можно качать без опасения.
-- [1337x.to](https://1337x.to/)**__________**[torrentking.eu](https://torrentking.eu/)**__________**[torrentz2.eu](https://torrentz2.eu/)**__________**[torrentfunk.com](https://www.torrentfunk.com/)**__________**[rarbg.to](https://rarbg.to/index70.php) - Просто хорошие трекеры, про которые ничего особенного не скажешь.
+- [1337x.to](https://1337x.to/)__________[torrentking.eu](https://torrentking.eu/)__________[torrentz2.eu](https://torrentz2.eu/)__________[torrentfunk.com](https://www.torrentfunk.com/)__________[rarbg.to](https://rarbg.to/index70.php) - Просто хорошие трекеры, про которые ничего особенного не скажешь.
 - [rarbgmirror.xyz](https://rarbgmirror.xyz/) - много прона без регистрации.
 
 ##### Поисковики
@@ -928,7 +929,6 @@ https://drive.google.com/drive/u/0/folders/1Kniiw-sBuEsj41spB4G8JWcxSLhfcXJC
 
 magnet:?xt=urn:btih:53f3eff363f805dd643c1ac0c7f8ab66a985d213&dn=%d0%90%d1%80%d1%85%d0%b8%d0%b2%20%d0%b4%d0%be%d1%81%d0%be%d0%ba&tr=udp%3a%2f%2ftracker.openbittorrent.com%3a80%2fannounce&tr=udp%3a%2f%2ftracker.publicbt.com%3a80%2fannounce&tr=http%3a%2f%2ftracker.openbittorrent.com%2fannounce&tr=http%3a%2f%2ftracker.publicbt.com%2fannounce
 
-
 ***
 
 Пак 70Гб
@@ -938,7 +938,6 @@ magnet:?xt=urn:btih:53f3eff363f805dd643c1ac0c7f8ab66a985d213&dn=%d0%90%d1%80%d1%
 ![Неоткрывается](https://raw.githubusercontent.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/master/pic/paki_dlya_imidzhbord.PNG)
 
 magnet:?xt=urn:btih:ee5ab527caa134e0c12a03bf1818e1f1e3a761fd&dn=%D0%9F%D0%B0%D0%BA%D0%B8%20%D0%B4%D0%BB%D1%8F%20%D0%B8%D0%BC%D0%B8%D0%B4%D0%B6%D0%B1%D0%BE%D1%80%D0%B4
-
 
 ***
 
@@ -955,18 +954,6 @@ magnet:?xt=urn:btih:9885C2D8CF660236E777EE0D3F2E74B4F967DB69&dn=%d0%91%d0%b8%d0%
 ![](https://raw.githubusercontent.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/master/pic/(T)requested.png)
 
 magnet:?xt=urn:btih:48490890253391C9C7B1592DFDED633A62394373&dn=requested&tr=http%3a%2f%2ftracker.hongfire.com%3a2710%2fannounce&tr=http%3a%2f%2ftracker.mininova.org%2fannounce&tr=http%3a%2f%2ftpb.tracker.thepiratebay.org%3a80%2fannounce&tr=http%3a%2f%2fopen.tracker.thepiratebay.org%2fannounce&tr=http%3a%2f%2fvip.tracker.thepiratebay.org%2fannounce&tr=http%3a%2f%2fvtv.tracker.thepiratebay.org%2fannounce&tr=http%3a%2f%2ftv.tracker.thepiratebay.org%2fannounce&tr=http%3a%2f%2ftrackeri.rarbg.com%2fannounce&tr=http%3a%2f%2ftrackeri4.rarbg.com%3a80%2fannounce&tr=http%3a%2f%2ftracker.prq.to%2fannounce&tr=http%3a%2f%2feztv.tracker.prq.to%2fannounce&tr=http%3a%2f%2ftracker.ip-cloak.com%3a80%2fannounce&tr=http%3a%2f%2ftracker.paradise-tracker.com%3a10000%2fannounce&tr=http%3a%2f%2ftracker.paradise-tracker.com%3a12001%2fannounce&tr=http%3a%2f%2ftracker.tfile.ru%2fannounce.php%3fuk%3d1111111111%26&tr=http%3a%2f%2finferno.demonoid.com%3a3389%2fannounce&tr=http%3a%2f%2finferno.demonoid.com%3a3391%2fannounce&tr=http%3a%2f%2finferno.demonoid.com%3a3393%2fannounce&tr=http%3a%2f%2fannounce.freeexchange.ru%3a2710%2fannounce&tr=http%3a%2f%2fnyaatorrents.info%3a3277%2fannounce&tr=http%3a%2f%2ftracker.rusdivx.ee%2fannounce.php&tr=http%3a%2f%2fpirates.sumotracker.com%2fannounce&tr=http%3a%2f%2fwww.sumotracker.com%2fannounce&tr=http%3a%2f%2fdenis.stalker.h3q.com%3a6969%2fannounce&tr=http%3a%2f%2fdenis.stalker.h3q.com%2fannounce&tr=http%3a%2f%2fwww.torrent-downloads.to%3a2710%2fannounce&tr=http%3a%2f%2ftracker.bitreactor.to%3a2710%2fannounce&tr=http%3a%2f%2ftracker.bitnova.info%2fannounce&tr=http%3a%2f%2ftracker1.torrentum.pl%2fannounce&tr=http%3a%2f%2fanimaco.xlphp.net%3a80%2ftracker1%2fannounce.php&tr=http%3a%2f%2fuseekfile.com%3a2710%2fannounce&tr=http%3a%2f%2fezard.ma.cx%3a6969%2fannounce&tr=http%3a%2f%2fnikito.su%2fxxx%2ft.php%3fg%3dxxx%26type%3d_free&tr=http%3a%2f%2ffreetorrents.org.ru%2ftracker%2fannounce.php&tr=http%3a%2f%2fpowertracker.org%2ftorrent%2fbt%2fannounce.php%3fuk%3d0Vi53RmSNV%26&tr=http%3a%2f%2fbt.tfile.ru%3a8080%2fa
-
-***
-
-# Eсли уже почалося:
-
-План действий подразумевает 4 варианта чебурнета:
-
-1. Все деньги распили и нихуя не сделали.
-1. Введена кнопочка очебурачивания интернета.
-1. Введен белый список сайтов.
-1. Добро пожаловать. В Северную Корею 2.0. Снова.
-
 
 ***
 ***
