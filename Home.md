@@ -649,7 +649,7 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
-- [rsload.net](https://rsload.net/)**__________**[onhax.me](https://onhax.me/) - Варез/кряки/репаки/кейгены. Без хуёв.
+- [rsload.net](https://rsload.net/)__________[onhax.me](https://onhax.me/) - Варез/кряки/репаки/кейгены. Без хуёв.
 - [portableapps.com](https://portableapps.com/)
 - [softportal.com](https://www.softportal.com/)
 - [startcrack.com](https://startcrack.com/)
@@ -670,7 +670,7 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 - [Skidrow](https://www.skidrowcodex.net/)__________[CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
 - [isohunt.ee](https://isohunt.ee/) 
 - [small-games.info](https://small-games.info/) - Осторожнее, очень много локализации. Но можно найти и оригиналы. Для скачивания торрентов необходимо 1 репутация, без неё даёт ссылки на скачивае с параш вида Unibytes с анальными резалками скорости.
-- [igg-games.com](https://igg-games.com)__________[apunkagames.com](https://apunkagames.com/)__________[fullypcgames.net](https://www.fullypcgames.net/) - Ставят пароль на некоторые архивы. Пароль один и тот же. 
+- [igg-games.com](https://igg-games.com)****__________****[apunkagames.com](https://apunkagames.com/)****__________****[fullypcgames.net](https://www.fullypcgames.net/) - Ставят пароль на некоторые архивы. Пароль один и тот же. 
 - [myplaycity.com](https://www.myplaycity.com/) - Платные игры задаром, при том легально. Правда рекламы дохуя, но её можно выпилить. 
 - https://rutracker.org/forum/viewtopic.phpt=4252995 -Ромсет с играми SEGA 
 - https://rutracker.org/forum/viewtopic.phpt=4276171 -Для N64 
@@ -693,7 +693,7 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 - [nyaa.si](https://nyaa.si) - В основном анима, но есть и нормальный контент.
 - [opensubtitles.org](https://www.opensubtitles.org/ru) - Субтитры практически ко всему и практически на всех языках.
 Если русских субтитров нет на OpenSubtitles, то они есть здесь:
-- [subs.com.ru](https://subs.com.ru/)__________[subtitry.ru](https://subtitry.ru/)__________[vse-subtitri.ru](https://vse-subtitri.ru/) - Если русских субтитров нет на OpenSubtitles, то они есть здесь.
+- [subs.com.ru](https://subs.com.ru/)****__________****[subtitry.ru](https://subtitry.ru/)****__________****[vse-subtitri.ru](https://vse-subtitri.ru/) - Если русских субтитров нет на OpenSubtitles, то они есть здесь.
 
 ##### Литература:
 - [pdfstop.com](https://pdfstop.com/)
