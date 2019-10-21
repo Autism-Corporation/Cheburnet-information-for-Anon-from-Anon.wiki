@@ -649,7 +649,7 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 ##### Софт на пекарню:  
 - [alternativeto.net](https://alternativeto.net/) - Хороший, годный ресурс для поиска софта и аналогов к нему.
 - [irdevelopers.com](https://irdevelopers.com/)
-- Варез/кряки/репаки/кейгены. Без хуёв.
+Варез/кряки/репаки/кейгены. Без хуёв.
   - [rsload.net](https://rsload.net/)
   - [onhax.me](https://onhax.me/)
   - [karanpc.com](https://karanpc.com/)
@@ -669,10 +669,10 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
   - [mob.org](https://mob.org/) 
 
 ##### Игры:
-- [Skidrow](https://www.skidrowcodex.net/)__________[CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
+- [Skidrow](https://www.skidrowcodex.net/)_____[CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
 - [isohunt.ee](https://isohunt.ee/) 
 - [small-games.info](https://small-games.info/) - Осторожнее, очень много локализации. Но можно найти и оригиналы. Для скачивания торрентов необходимо 1 репутация, без неё даёт ссылки на скачивае с параш вида Unibytes с анальными резалками скорости.
-- Ставят пароль на некоторые архивы. Пароль один и тот же. 
+Ставят пароль на некоторые архивы. Пароль один и тот же. 
   - [igg-games.com](https://igg-games.com)
   - [apunkagames.com](https://apunkagames.com/)
   - [fullypcgames.net](https://www.fullypcgames.net/)
