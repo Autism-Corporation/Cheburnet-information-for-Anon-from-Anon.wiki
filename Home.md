@@ -662,11 +662,11 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
 - [4pda.ru](https://4pda.ru/) - Без иронии. После наступления чебурнета эта файлопомойка начнёт массово тереть варез, лишь бы её не заблочили. Качай пока не поздно.
 
 Мало чем отличаются друг от друга, разве что вандалы с наших обменников могут русифицировать приложение.
-- [apk4fun.com](https://www.apk4fun.com/)
-- [apkmirror.com](https://www.apkmirror.com/) 
-- [apkpure.com](https://apkpure.com) 
-- [trashbox.ru](https://trashbox.ru/)
-- [mob.org](https://mob.org/) 
+  - [apk4fun.com](https://www.apk4fun.com/)
+  - [apkmirror.com](https://www.apkmirror.com/) 
+  - [apkpure.com](https://apkpure.com) 
+  - [trashbox.ru](https://trashbox.ru/)
+  - [mob.org](https://mob.org/) 
 
 ##### Игры:
 - [Skidrow](https://www.skidrowcodex.net/)__________[CPY](https://cpy-crack.com/) - Годные репакеры, в отличие от наших действительно ничего не вырезают и не перекодируют. Не ставят ватермарки, не вшивают заставки и рекламу. И уж тем более ничего не переводят. 
@@ -677,15 +677,17 @@ FreeBSD handbook: https://www.freebsd.org/doc/en_US.ISO8859-1/books/handbook/
   - [apunkagames.com](https://apunkagames.com/)
   - [fullypcgames.net](https://www.fullypcgames.net/)
 - [myplaycity.com](https://www.myplaycity.com/) - Платные игры задаром, при том легально. Правда рекламы дохуя, но её можно выпилить. 
-- https://rutracker.org/forum/viewtopic.phpt=4252995 -Ромсет с играми SEGA 
-- https://rutracker.org/forum/viewtopic.phpt=4276171 -Для N64 
-- https://rutracker.org/forum/viewtopic.phpt=4523057 -Для SNES 
-- https://rutracker.org/forum/viewtopic.phpt=4886232 -Для GBA 
+
+Консольные игры, олдовые и не очень: 
+
+- https://rutracker.org/forum/viewtopic.phpt=4252995 - Ромсет с играми SEGA 
+- https://rutracker.org/forum/viewtopic.phpt=4276171 - Для N64 
+- https://rutracker.org/forum/viewtopic.phpt=4523057 - Для SNES 
+- https://rutracker.org/forum/viewtopic.phpt=4886232 - Для GBA 
 - https://www.reddit.com/r/Roms/comments/7z9rv8/26_consoles_100000_roms_full_rom_packs_retro_file/ 
 - https://nblog.org/rompacks-romsets/ 
 - https://www.reddit.com/r/Roms/comments/9da291/complete_romset_downloads_2018_versions_nointro/ 
 
-Консольные игры, олдовые и не очень: 
 - [coolrom.com](https://coolrom.com.au/)
 - [emuparadise.me](https://www.emuparadise.me/) 
 - [romsmania.cc](https://romsmania.cc/)
