@@ -94,6 +94,8 @@
 ***
 
 # шакализация информации:
+![](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/blob/master/pic/tv_butilka10.png)
+
 1. Книги весят мало, их хорошо жмёт [7-Zip](https://7-zip-portable.ru.uptodown.com/windows). Например книгу в 1.5МБ при режиме сжатии ultra сжимает до 400КБ ([WinRar](https://winrar.ru.uptodown.com/windows) при максимальном сжатии сжимает чуть по хуже - до ~420КБ)
 2. Установочники игорянов и некоторых программ весят много, но тут ничего не поделаешь они уже сжаты по максимуму.
 1. Аудио прекрасно прекрасно сжимает aac или opus до 64 кбит/с. То есть, трек будет весить мегабайта 2-3, альбом - 200-300 мб.
