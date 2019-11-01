@@ -1,6 +1,6 @@
 # [Копия этой страницы без двачесленга и шуток про бутылку](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/blob/master/home.md)
 
-[Онлайн время до блока вашего ануса](https://russia404.net/) - Чебурнет наступил! Press F to pay respects.
+[Онлайн время блока вашего ануса](https://russia404.net/) - Чебурнет наступил! Press F to pay respects.
 
 ***
 ![](https://github.com/Autism-Corporation/Cheburnet-information-for-Anon-from-Anon/blob/master/pic/tv_butilka.png)
