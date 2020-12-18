@@ -297,7 +297,7 @@ DNS Crypt - защита от [перехвата DNS](https://en.wikipedia.org/
 
 ***
 
-# Oсновные программы для пеки
+# Oсновные программы для пк
 [Kali Linux](https://www.kali.org/downloads/) — думаю тут не нужны объяснения.
 
 
